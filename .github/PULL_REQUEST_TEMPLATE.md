@@ -1,10 +1,9 @@
 ## Description
-What does this PR do?
+Short explanation of what this PR does.
 
-## Related Issue / Ticket
-TODO-XXX
+## Changes
+- What was added or updated
+- Any important change
 
-## Changes Made
-- 
-- 
-
+## Testing
+- How was this tested?
